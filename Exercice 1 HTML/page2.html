@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex1HTML</title>
+</head>
+<body>
+
+    <p><em>Lorem ipsum dolor sit amet consectetur</em>, adipisicing elit. <strong>Totam</strong> hic nulla, non quibusdam fuga veritatis laborum vero accusamus aspernatur quidem assumenda soluta similique. Necessitatibus quod libero porro voluptatem! Pariatur, iusto?</p>
+    <hr>
+    <blockquote>Le jeu propose d'incarner Jeremy Fitzgerald, un veilleur de nuit chargé de surveiller une pizzeria de minuit à six heures du matin, chaque nuit durant une semaine.</blockquote>
+    <cite>Wikipedia</cite>
+    <hr>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. <q>Le jeu propose d'incarner Jeremy Fitzgerald, un veilleur de nuit chargé de surveiller une pizzeria de minuit à six heures du matin, chaque nuit durant une semaine.</q> Natus ab consequatur pariatur quas at nesciunt laudantium ipsam maxime ullam omnis, esse similique. Repellendus soluta numquam distinctio totam quo, quibusdam aliquid.</p>
+    <hr>
+    <mark>Fait</mark> par <small>moi</small>
+    <hr>
+
+    <nav aria-label="Barre de navigation">
+        <ul>
+            <li><a href="#actu-1">Article 1</a></li>
+            <li><a href="#actu-2">Article 2</a></li>
+            <li><a href="#actu-3">Formulaire</a></li>
+        </ul>
+    </nav>
+
+    <hr>
+    <main>
+
+        <article id="actu-1">
+            <h2>Le pain</h2>
+            <p><time datetime="2026-12-16">16 décembre 2026</time></p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus ipsum aut nam minima enim, impedit veniam nulla pariatur molestias dolores dolorum recusandae, dolorem quod. Veniam aspernatur laborum ex harum maxime.</p>
+            <figure>
+                <img src="/Images/CODAAAAAAAAAAAAAAAAAAAAAAGE.jpg" alt="Illustration liée au pain">
+                <figcaption>This is bootiful</figcaption>
+            </figure>
+        </article>
+        <hr>
+
+        <article id="actu-2">
+            <h2>Le lait</h2>
+            <p><time datetime="2026-12-16">16 décembre 2026</time></p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus ipsum aut nam minima enim, impedit veniam nulla pariatur molestias dolores dolorum recusandae, dolorem quod. Veniam aspernatur laborum ex harum maxime.</p>
+        </article>
+        <hr>
+
+        <aside aria-label="Liens utiles">
+            <ul>
+                <li><a href="page2.html">Page</a></li>
+                <li><a href="page2.html">Same</a></li>
+            </ul>
+        </aside>
+        <hr>
+
+        <form id="actu-3">
+            <fieldset>
+                <legend>Identité</legend>
+
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="age">Âge</label>
+                <input type="number" id="age" name="age" min="13" max="150" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Préférences</legend>
+
+                <label for="niveau-debutant">Débutant</label>
+                <input type="radio" id="niveau-debutant" value="Debutant" name="preferences">
+
+                <label for="niveau-intermediaire">Intermédiaire</label>
+                <input type="radio" id="niveau-intermediaire" value="Intermediaire" name="preferences">
+
+                <label for="niveau-avance">Avancé</label>
+                <input type="radio" id="niveau-avance" value="Avance" name="preferences">
+
+                <label for="newsletter">Newsletter</label>
+                <input type="checkbox" id="newsletter" name="newsletter" value="N">
+
+                <label for="cgu">Conditions d'utilisation obligatoire</label>
+                <input type="checkbox" id="cgu" name="cgu" value="C" required>
+            </fieldset>
+
+            <button type="submit">Valider</button>
+        </form>
+
+    </main>
+</body>
+</html>
