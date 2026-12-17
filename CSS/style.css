@@ -101,10 +101,10 @@ border-right-style: dashed;
     width: 750px;
     height: 250px;
     font-size: 22px;
-    background-color: rgb(111, 131, 137);
-border-top-style: dashed;
-border-bottom-style: dashed;
-border-left-style: dashed;
+        background-color: rgb(111, 131, 137);
+    border-top-style: dashed;
+    border-bottom-style: dashed;          
+    border-left-style: dashed;
 border-right-style: dashed;
 
 
