@@ -96,6 +96,8 @@ border-right-style: dashed;
 }
 
 #divo{
+  
+
     padding: 20px;
     border: 15px;
     width: 750px;
@@ -121,6 +123,18 @@ border-top-style: dashed;
 border-bottom-style: dashed;
 border-left-style: dashed;
 border-right-style: dashed;
+margin-left: auto;
 
 
+
+
+}
+
+#divo,
+#divi{
+    display: inline-block;
+   
+    
+    vertical-align: top;
+  
 }
