@@ -123,7 +123,7 @@ border-top-style: dashed;
 border-bottom-style: dashed;
 border-left-style: dashed;
 border-right-style: dashed;
-margin-left: auto;
+
 
 
 
@@ -133,7 +133,7 @@ margin-left: auto;
 #divo,
 #divi{
     display: inline-block;
-   
+   margin: 20px;
     
     vertical-align: top;
   
