@@ -274,7 +274,73 @@ button{
     box-shadow: 8px 9px 5px rgb(223, 179, 70), 8px -9px 5px red  ;
 }
 
+#youtube-link{
+    display: block;
+    text-align: center;
+}
+
 .fa-youtube{
     color: brown;
-    size: 100px;
+    font-size: 100px;
+}
+
+#block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    width: 250px;
+    margin-right: auto;
+    margin-left: auto;
+    border-style: solid;
+    border-width: 5px;
+    border-color: black;
+    font-size: 50px;
+    background-color: blanchedalmond;
+    color: palevioletred;
+    text-align: center;
+    transform: rotateX(180deg) rotateY(180deg);
+    scale: (3,3);
+    transform: matrix(1,0,0,1,0,0);
+}
+
+#block2{
+display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    width: 250px;
+    margin-right: auto;
+    margin-left: auto;
+    border-style: solid;
+    border-width: 5px;
+    border-color: black;
+    font-size: 50px;
+    background-color: rgb(124, 87, 32);
+    color: rgb(109, 71, 83);
+    text-align: center;
+    animation: mySlide, myColorChanges;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+    animation-delay: 1s;
+    animation-timing-function: linear;
+}
+
+@keyframes mySlide{
+    from{margin-left: 80%;}
+    to{margin-left: 0%;}
+}
+
+@keyframes myColorChanges{
+    10%{background-color: aliceblue;}
+    20%{background-color:antiquewhite;}
+    30%{background-color:aqua;}
+    40%{background-color:aquamarine;}
+    50%{background-color:azure;}
+    60%{background-color:beige;}
+    70%{background-color:bisque;}
+    80%{background-color:black;}
+    90%{background-color:blanchedalmond;}
+    100%{background-color:brown;}
 }
