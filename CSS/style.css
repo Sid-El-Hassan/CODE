@@ -241,7 +241,7 @@ button{
     font-size: 90px;
     width: 500px;
     height: 250px;
-    margin: 5px auto;
+    margin: 5px;
     border-radius: 50px;
     border-width: 0.5px;
     border-color: rgb(174, 170, 182);
@@ -249,3 +249,32 @@ button{
     font-style: italic;
 }
 
+#hellaurr{
+    height: 200px;
+    width: 550px;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.button-paragraph{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.button-paragraph,
+#hellaurr{
+    vertical-align: top;
+
+}
+
+#luv:hover{
+    text-shadow: 8px 9px 5px rgb(223, 179, 70), 8px -9px 5px red;
+    box-shadow: 8px 9px 5px rgb(223, 179, 70), 8px -9px 5px red  ;
+}
+
+.fa-youtube{
+    color: brown;
+    size: 100px;
+}
